@@ -5,21 +5,21 @@
 class Sbomlyze < Formula
   desc "A fast, reliable SBOM diff and analysis tool"
   homepage "https://sbomlyze.com"
-  version "0.8.1"
+  version "0.9.0"
   license "Apache-2.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.8.1/sbomlyze_0.8.1_Darwin_x86_64.tar.gz"
-      sha256 "3406bb81d9ef0e25eb33871bed9efe24a6d75b186ca9708b66ce3e486d343b2d"
+      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.9.0/sbomlyze_0.9.0_Darwin_x86_64.tar.gz"
+      sha256 "ac9607827639522cebda839c5b4d7d2e01422431dc4c55914a304b45e9bb8401"
 
       define_method(:install) do
         bin.install "sbomlyze"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.8.1/sbomlyze_0.8.1_Darwin_arm64.tar.gz"
-      sha256 "04d623be947a2e231dc158aa82fd4544ded6beefb604f8a399c919b70734528a"
+      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.9.0/sbomlyze_0.9.0_Darwin_arm64.tar.gz"
+      sha256 "f54fb2d4020189ae3f10bc9cbee31a0dd8176fcecd78e2d7c9d106664f12e59c"
 
       define_method(:install) do
         bin.install "sbomlyze"
@@ -29,22 +29,22 @@ class Sbomlyze < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.8.1/sbomlyze_0.8.1_Linux_x86_64.tar.gz"
-      sha256 "098548a6dce5d7db10ec6528930fa64d0581b0b0fede879ba60bef589545f815"
+      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.9.0/sbomlyze_0.9.0_Linux_x86_64.tar.gz"
+      sha256 "ea808ffff476e468a6175dca863558255895e7ced2d385575dc82f7bf68692a6"
       define_method(:install) do
         bin.install "sbomlyze"
       end
     end
     if Hardware::CPU.arm? && !Hardware::CPU.is_64_bit?
-      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.8.1/sbomlyze_0.8.1_Linux_armv6.tar.gz"
-      sha256 "4e00ccbbffe0431b5f7d8cdfb62cb50fc695848bab7f92081de7eb0a2571cc33"
+      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.9.0/sbomlyze_0.9.0_Linux_armv6.tar.gz"
+      sha256 "12eebfd39737de4459af0f7b86f3c41e3994d454e38b4f7af63166aac6f1b5d6"
       define_method(:install) do
         bin.install "sbomlyze"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.8.1/sbomlyze_0.8.1_Linux_arm64.tar.gz"
-      sha256 "7617c54bc694a0d3e9174f35710ae92e91861a1732383d4b65126794bd77b19e"
+      url "https://github.com/rezmoss/sbomlyze/releases/download/v0.9.0/sbomlyze_0.9.0_Linux_arm64.tar.gz"
+      sha256 "dcfd7596b81e421c6cabf4da7f23c779cacc4f7b6d981c98262aa95a2aeac8ee"
       define_method(:install) do
         bin.install "sbomlyze"
       end
